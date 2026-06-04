@@ -289,12 +289,6 @@ This project demonstrates:
 
 ---
 
-## 📄 License
-
-This project is available under the MIT License. Feel free to use, modify, and distribute it for educational and research purposes.
-
----
-
 ## 👨‍💻 Author
 
 Developed as a machine learning and recommender systems project to explore collaborative filtering techniques and personalized recommendation engines.
