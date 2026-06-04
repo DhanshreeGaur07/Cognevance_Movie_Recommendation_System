@@ -1,0 +1,101 @@
+movieId,title,genres,predicted_rating,userId,method,rank
+1243,Rosencrantz and Guildenstern Are Dead (1990),Comedy|Drama,5.0,1,KNN,1
+3022,"General, The (1926)",Comedy|War,5.0,1,KNN,2
+2106,Swing Kids (1993),Drama|War,5.0,1,KNN,3
+79702,Scott Pilgrim vs. the World (2010),Action|Comedy|Fantasy|Musical|Romance,5.0,1,KNN,4
+4634,Penn & Teller Get Killed (1989),Adventure|Comedy,5.0,1,KNN,5
+2067,Doctor Zhivago (1965),Drama|Romance|War,5.0,1,KNN,6
+8014,"Spring, Summer, Fall, Winter... and Spring (Bom yeoreum gaeul gyeoul geurigo bom) (2003)",Drama,5.0,1,KNN,7
+1296,"Room with a View, A (1986)",Drama|Romance,5.0,1,KNN,8
+2240,My Bodyguard (1980),Drama,5.0,1,KNN,9
+4180,Reform School Girls (1986),Action|Drama,5.0,1,KNN,10
+589,Terminator 2: Judgment Day (1991),Action|Sci-Fi,3.7,1,SVD,1
+1200,Aliens (1986),Action|Adventure|Horror|Sci-Fi,3.57,1,SVD,2
+2762,"Sixth Sense, The (1999)",Drama|Horror|Mystery,3.35,1,SVD,3
+1968,"Breakfast Club, The (1985)",Comedy|Drama,3.17,1,SVD,4
+1259,Stand by Me (1986),Adventure|Drama,3.11,1,SVD,5
+32,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller,3.1,1,SVD,6
+1036,Die Hard (1988),Action|Crime|Thriller,3.09,1,SVD,7
+2918,Ferris Bueller's Day Off (1986),Comedy,2.98,1,SVD,8
+858,"Godfather, The (1972)",Crime|Drama,2.97,1,SVD,9
+1387,Jaws (1975),Action|Horror,2.83,1,SVD,10
+475,In the Name of the Father (1993),Drama,5.0,42,KNN,1
+1283,High Noon (1952),Drama|Western,5.0,42,KNN,2
+64969,Yes Man (2008),Comedy,5.0,42,KNN,3
+67618,Strictly Sexual (2008),Comedy|Drama|Romance,5.0,42,KNN,4
+2772,Detroit Rock City (1999),Comedy,5.0,42,KNN,5
+94,Beautiful Girls (1996),Comedy|Drama|Romance,5.0,42,KNN,6
+2114,"Outsiders, The (1983)",Drama,5.0,42,KNN,7
+7034,Show Me Love (Fucking Åmål) (1998),Drama|Romance,5.0,42,KNN,8
+633,Denise Calls Up (1995),Comedy,5.0,42,KNN,9
+106918,"Secret Life of Walter Mitty, The (2013)",Adventure|Comedy|Drama,5.0,42,KNN,10
+2858,American Beauty (1999),Drama|Romance,4.37,42,SVD,1
+589,Terminator 2: Judgment Day (1991),Action|Sci-Fi,3.68,42,SVD,2
+480,Jurassic Park (1993),Action|Adventure|Sci-Fi|Thriller,3.46,42,SVD,3
+2762,"Sixth Sense, The (1999)",Drama|Horror|Mystery,3.44,42,SVD,4
+1240,"Terminator, The (1984)",Action|Sci-Fi|Thriller,2.92,42,SVD,5
+3147,"Green Mile, The (1999)",Crime|Drama,2.87,42,SVD,6
+377,Speed (1994),Action|Romance|Thriller,2.86,42,SVD,7
+2916,Total Recall (1990),Action|Adventure|Sci-Fi|Thriller,2.8,42,SVD,8
+1259,Stand by Me (1986),Adventure|Drama,2.59,42,SVD,9
+1200,Aliens (1986),Action|Adventure|Horror|Sci-Fi,2.56,42,SVD,10
+3072,Moonstruck (1987),Comedy|Romance,5.0,100,KNN,1
+322,Swimming with Sharks (1995),Comedy|Drama,5.0,100,KNN,2
+170705,Band of Brothers (2001),Action|Drama|War,5.0,100,KNN,3
+8968,After the Sunset (2004),Action|Adventure|Comedy|Crime|Thriller,5.0,100,KNN,4
+74946,She's Out of My League (2010),Comedy,5.0,100,KNN,5
+906,Gaslight (1944),Drama|Thriller,5.0,100,KNN,6
+905,It Happened One Night (1934),Comedy|Romance,5.0,100,KNN,7
+161582,Hell or High Water (2016),Crime|Drama,5.0,100,KNN,8
+3505,No Way Out (1987),Drama|Mystery|Thriller,5.0,100,KNN,9
+89904,The Artist (2011),Comedy|Drama|Romance,5.0,100,KNN,10
+1,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy,2.18,100,SVD,1
+150,Apollo 13 (1995),Adventure|Drama|IMAX,1.86,100,SVD,2
+527,Schindler's List (1993),Drama|War,1.7,100,SVD,3
+39,Clueless (1995),Comedy|Romance,1.66,100,SVD,4
+500,Mrs. Doubtfire (1993),Comedy|Drama,1.65,100,SVD,5
+588,Aladdin (1992),Adventure|Animation|Children|Comedy|Musical,1.61,100,SVD,6
+1704,Good Will Hunting (1997),Drama|Romance,1.6,100,SVD,7
+318,"Shawshank Redemption, The (1994)",Crime|Drama,1.58,100,SVD,8
+260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi,1.58,100,SVD,9
+2797,Big (1988),Comedy|Drama|Fantasy|Romance,1.56,100,SVD,10
+81834,Harry Potter and the Deathly Hallows: Part 1 (2010),Action|Adventure|Fantasy|IMAX,5.0,250,KNN,1
+79091,Despicable Me (2010),Animation|Children|Comedy|Crime,5.0,250,KNN,2
+72641,"Blind Side, The  (2009)",Drama,5.0,250,KNN,3
+69844,Harry Potter and the Half-Blood Prince (2009),Adventure|Fantasy|Mystery|Romance|IMAX,5.0,250,KNN,4
+27773,Old Boy (2003),Mystery|Thriller,5.0,250,KNN,5
+5570,Thesis (Tesis) (1996),Drama|Horror|Thriller,5.0,250,KNN,6
+2594,Open Your Eyes (Abre los ojos) (1997),Drama|Romance|Sci-Fi|Thriller,5.0,250,KNN,7
+2019,Seven Samurai (Shichinin no samurai) (1954),Action|Adventure|Drama,5.0,250,KNN,8
+5607,"Son of the Bride (Hijo de la novia, El) (2001)",Comedy|Drama,5.0,250,KNN,9
+46970,Talladega Nights: The Ballad of Ricky Bobby (2006),Action|Comedy,5.0,250,KNN,10
+527,Schindler's List (1993),Drama|War,0.5,250,SVD,1
+356,Forrest Gump (1994),Comedy|Drama|Romance|War,0.5,250,SVD,2
+1,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy,0.5,250,SVD,3
+1028,Mary Poppins (1964),Children|Comedy|Fantasy|Musical,0.5,250,SVD,4
+593,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller,0.5,250,SVD,5
+4306,Shrek (2001),Adventure|Animation|Children|Comedy|Fantasy|Romance,0.5,250,SVD,6
+364,"Lion King, The (1994)",Adventure|Animation|Children|Drama|Musical|IMAX,0.5,250,SVD,7
+34,Babe (1995),Children|Drama,0.5,250,SVD,8
+919,"Wizard of Oz, The (1939)",Adventure|Children|Fantasy|Musical,0.5,250,SVD,9
+595,Beauty and the Beast (1991),Animation|Children|Fantasy|Musical|Romance|IMAX,0.5,250,SVD,10
+68157,Inglourious Basterds (2009),Action|Drama|War,5.0,375,KNN,1
+1296,"Room with a View, A (1986)",Drama|Romance,5.0,375,KNN,2
+1188,Strictly Ballroom (1992),Comedy|Romance,5.0,375,KNN,3
+1735,Great Expectations (1998),Drama|Romance,5.0,375,KNN,4
+74727,Gentlemen of Fortune (Dzhentlmeny udachi) (1972),Comedy|Crime|Drama|Mystery,5.0,375,KNN,5
+79702,Scott Pilgrim vs. the World (2010),Action|Comedy|Fantasy|Musical|Romance,5.0,375,KNN,6
+8641,Anchorman: The Legend of Ron Burgundy (2004),Comedy,5.0,375,KNN,7
+333,Tommy Boy (1995),Comedy,5.0,375,KNN,8
+68237,Moon (2009),Drama|Mystery|Sci-Fi|Thriller,5.0,375,KNN,9
+2599,Election (1999),Comedy,5.0,375,KNN,10
+2571,"Matrix, The (1999)",Action|Sci-Fi|Thriller,1.06,375,SVD,1
+296,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,0.97,375,SVD,2
+110,Braveheart (1995),Action|Drama|War,0.88,375,SVD,3
+593,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller,0.84,375,SVD,4
+2959,Fight Club (1999),Action|Crime|Drama|Thriller,0.84,375,SVD,5
+4993,"Lord of the Rings: The Fellowship of the Ring, The (2001)",Adventure|Fantasy,0.76,375,SVD,6
+527,Schindler's List (1993),Drama|War,0.75,375,SVD,7
+7153,"Lord of the Rings: The Return of the King, The (2003)",Action|Adventure|Drama|Fantasy,0.69,375,SVD,8
+150,Apollo 13 (1995),Adventure|Drama|IMAX,0.68,375,SVD,9
+2028,Saving Private Ryan (1998),Action|Drama|War,0.68,375,SVD,10
